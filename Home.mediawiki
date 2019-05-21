@@ -1,6 +1,0 @@
-Welcome to the adbshellkit wiki!
-
-
-
-== https://github.com/kwattsorg/adbshellkit/wiki/Frequently-Asked-Questions ==
-== https://github.com/kwattsorg/adbshellkit/wiki/Privacy-Policy ==
