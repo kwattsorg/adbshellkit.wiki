@@ -1,5 +1,3 @@
-= General =
-
 == Who are you? Who or what is Adbshellkit? ==
 I'm just another developer making apps to fill the gap for apps I need and couldn't find. This app provides a way to save and quickly run shell commands directly on the mobile device. 
 
