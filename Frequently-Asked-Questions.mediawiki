@@ -13,6 +13,10 @@ The permissions are for commands that require it, either flagged by you when sav
 == I'm confused! How can I do what I want to do? ==
 Really step back and think through what your trying to accomplish. In most cases this app isn't what you need, or, the UI design lacks clarity. If you find that the app got you to what you needed to accomplish, but it was overly complex, let us know! Any suggestions to make the UI easier, simpler, and more fun overall - that's what it's all about. 
 
+== I need to run this command.. Can you tell me what is the procedure? adb shell pm grant com.fb.fluid android.permission.WRITE_SECURE_SETTINGS ==
+Run the command directly removing the "adb shell" part - it'd be just "pm grant com.fb.fluid android.permission.WRITE_SECURE_SETTINGS". This command may still not work, since it requires elevated permissions.
+
+
 == Do you recommend any good therapists? == 
 No, but let me know if you find a good one! 
 
