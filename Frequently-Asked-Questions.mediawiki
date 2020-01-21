@@ -19,6 +19,10 @@ Run the command directly removing the "adb shell" part - it'd be just "pm grant 
 Further, to run some commands you may have to give adbshellkit explicit permissions. This requires going into developer options, enable USB debugging, and running 'adb shell grant net.kwatts.android.droidcommandpro <permission>'. A list of ones to start with include, 
 ```
 adb shell pm grant net.kwatts.android.droidcommandpro android.permission.WRITE_SECURE_SETTINGS
+adb shell pm grant net.kwatts.android.droidcommandpro android.permission.WRITE_SECURE_SETTINGS
+adb shell pm grant net.kwatts.android.droidcommandpro android.permission.DUMP
+adb shell pm grant net.kwatts.android.droidcommandpro android.permission.READ_LOGS
+adb shell pm grant net.kwatts.android.droidcommandpro android.permission.GET_APP_OPS_STATS
 ```
 
 == How can I add my own custom binaries or scripts? ==
