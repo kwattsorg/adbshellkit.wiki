@@ -17,7 +17,7 @@ Really step back and think through what your trying to accomplish. In most cases
 Run the command directly removing the "adb shell" part - it'd be just "pm grant com.fb.fluid android.permission.WRITE_SECURE_SETTINGS". This command may still not work, since it requires elevated permissions.
 
 == Lots of commands are returning that I don't have permission... 
-To run some commands you have to give adbshellkit explicit permission. This requires going into developer options, enable USB debugging, and running 'adb shell grant net.kwatts.android.droidcommandpro <permission>'. A list of ones to start with include, 
+To run some commands you have to give adbshellkit explicit permission. This requires going into developer options, enable USB debugging, and running 'adb shell grant net.kwatts.android.droidcommandpro permission_name'. A list of ones to start with include, 
 ```
 adb shell pm grant net.kwatts.android.droidcommandpro android.permission.WRITE_SECURE_SETTINGS
 adb shell pm grant net.kwatts.android.droidcommandpro android.permission.DUMP
