@@ -23,6 +23,7 @@ adb shell pm grant net.kwatts.android.droidcommandpro android.permission.WRITE_S
 adb shell pm grant net.kwatts.android.droidcommandpro android.permission.DUMP
 adb shell pm grant net.kwatts.android.droidcommandpro android.permission.READ_LOGS
 adb shell pm grant net.kwatts.android.droidcommandpro android.permission.GET_APP_OPS_STATS
+adb shell pm grant net.kwatts.android.droidcommandpro android.permission.INTERACT_ACROSS_USERS
 ```
 
 == How can I add my own custom binaries or scripts? ==
