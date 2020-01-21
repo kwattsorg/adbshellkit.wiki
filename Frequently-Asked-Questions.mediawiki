@@ -16,6 +16,10 @@ Really step back and think through what your trying to accomplish. In most cases
 == I need to run this command.. Can you tell me what is the procedure? adb shell pm grant com.fb.fluid android.permission.WRITE_SECURE_SETTINGS ==
 Run the command directly removing the "adb shell" part - it'd be just "pm grant com.fb.fluid android.permission.WRITE_SECURE_SETTINGS". This command may still not work, since it requires elevated permissions.
 
+Further, to run some commands you may have to give adbshellkit explicit permissions. This requires going into developer options, enable USB debugging, and running 'adb shell grant net.kwatts.android.droidcommandpro <permission>'. A list of ones to start with include, 
+```
+adb shell pm grant net.kwatts.android.droidcommandpro android.permission.WRITE_SECURE_SETTINGS
+```
 
 == How can I add my own custom binaries or scripts? ==
 All your files are located in the /data/data/net.kwatts.android.droidcommandpro/files directory on the mobile device. For custom scripts, you can put them in the /data/data/net.kwatts.android.droidcommandpro/files/scripts directory. Persisting the commands across upgrades is still a work in progress. The ability to store the commands to the cloud, e.g. Google Storage, is there, but a clean workflow for persistence has not been designed as of yet. 
